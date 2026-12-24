@@ -2,7 +2,7 @@
 title: "Cronologia de um profissional de sucesso após o curso de ozonioterapia aplicado a estética"
 description: "Cronologia de um profissional de sucesso após o curso de ozonioterapia aplicado a estética"
 pubDate: "2026-12-24"
-heroImage: "/images/cronologia-de-um-profissional-de-sucesso-apos-o-curso-de-ozonioterapia-aplicado-.jpg"
+heroImage: "https://images.pexels.com/photos/36338411/pexels-photo-36338411.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia aplicada à estética"
   - "profissionalismo na estética"

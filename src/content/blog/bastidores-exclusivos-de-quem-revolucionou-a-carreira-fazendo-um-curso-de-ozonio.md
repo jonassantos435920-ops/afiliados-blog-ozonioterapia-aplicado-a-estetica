@@ -2,7 +2,7 @@
 title: "Bastidores exclusivos de quem revolucionou a carreira fazendo um curso de ozonioterapia aplicado a estética"
 description: "Bastidores exclusivos de quem revolucionou a carreira fazendo um curso de ozonioterapia aplicado a estética"
 pubDate: "2026-12-24"
-heroImage: "/images/bastidores-exclusivos-de-quem-revolucionou-a-carreira-fazendo-um-curso-de-ozonio.jpg"
+heroImage: "https://images.pexels.com/photos/33756693/pexels-photo-33756693.png?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia aplicada a estetica"
   - "cursos de ozonioterapia"

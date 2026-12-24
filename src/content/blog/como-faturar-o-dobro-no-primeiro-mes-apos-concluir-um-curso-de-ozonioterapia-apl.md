@@ -2,7 +2,7 @@
 title: "Como faturar o dobro no primeiro mês após concluir um curso de ozonioterapia aplicado a estética"
 description: "Descubra como dobrar seu faturamento no primeiro mês após concluir um curso de ozonioterapia aplicado à estética e domine o mercado com confiança."
 pubDate: "2026-12-24"
-heroImage: "/images/como-faturar-o-dobro-no-primeiro-mes-apos-concluir-um-curso-de-ozonioterapia-apl.jpg"
+heroImage: "https://images.pexels.com/photos/36675184/pexels-photo-36675184.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia estética"
   - "cursos ozonoterapia"

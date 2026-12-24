@@ -2,7 +2,7 @@
 title: "Mitos e verdades revelados sobre a grade curricular de um curso de ozonioterapia aplicado a estética"
 description: "Mitos e verdades revelados sobre a grade curricular de um curso de ozonioterapia aplicado a estética"
 pubDate: "2026-12-24"
-heroImage: "/images/mitos-e-verdades-revelados-sobre-a-grade-curricular-de-um-curso-de-ozonioterapia.jpg"
+heroImage: "https://images.pexels.com/photos/36338411/pexels-photo-36338411.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia estética"
   - "cursos ozonioterapia"

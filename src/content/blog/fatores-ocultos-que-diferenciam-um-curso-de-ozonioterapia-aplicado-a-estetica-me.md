@@ -2,7 +2,7 @@
 title: "Fatores ocultos que diferenciam um curso de ozonioterapia aplicado a estética medíocre de um excelente"
 description: "Fatores ocultos que diferenciam um curso de ozonioterapia aplicado a estética medíocre de um excelente"
 pubDate: "2026-12-24"
-heroImage: "/images/fatores-ocultos-que-diferenciam-um-curso-de-ozonioterapia-aplicado-a-estetica-me.jpg"
+heroImage: "https://images.pexels.com/photos/11816686/pexels-photo-11816686.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "estética"

@@ -2,7 +2,7 @@
 title: "Qual o retorno sobre o investimento real ao finalizar um curso de ozonioterapia aplicado a estética?"
 description: "Qual o retorno sobre o investimento real ao finalizar um curso de ozonioterapia aplicado a estética?"
 pubDate: "2026-12-24"
-heroImage: "/images/qual-o-retorno-sobre-o-investimento-real-ao-finalizar-um-curso-de-ozonioterapia-.jpg"
+heroImage: "https://images.pexels.com/photos/40473740/pexels-photo-40473740.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "estética"

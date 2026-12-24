@@ -2,7 +2,7 @@
 title: "Alquimia profissional: transformando pacientes fiéis através de um curso de ozonioterapia aplicado a estética"
 description: "Alquimia profissional: transformando pacientes fiéis através de um curso de ozonioterapia aplicado a estética"
 pubDate: "2026-12-24"
-heroImage: "/images/alquimia-profissional-transformando-pacientes-fieis-atraves-de-um-curso-de-ozoni.jpg"
+heroImage: "https://images.pexels.com/photos/31613321/pexels-photo-31613321.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia estética"
   - "curso ozonioterapia aplicada à estética"

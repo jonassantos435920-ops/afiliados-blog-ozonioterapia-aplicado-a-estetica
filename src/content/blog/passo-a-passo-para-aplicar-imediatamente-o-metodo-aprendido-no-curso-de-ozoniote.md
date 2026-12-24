@@ -2,7 +2,7 @@
 title: "Passo a passo para aplicar imediatamente o método aprendido no curso de ozonioterapia aplicado a estética"
 description: "Passo a passo para aplicar imediatamente o método aprendido no curso de ozonioterapia aplicado a estética"
 pubDate: "2026-12-24"
-heroImage: "/images/passo-a-passo-para-aplicar-imediatamente-o-metodo-aprendido-no-curso-de-ozoniote.jpg"
+heroImage: "https://images.pexels.com/photos/4541996/pexels-photo-4541996.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonoterapia"
   - "estética"

@@ -2,7 +2,7 @@
 title: "Anatomia de uma certificação de elite: o que esperar de um curso de ozonioterapia aplicado a estética"
 description: "Descubra tudo sobre o curso de ozonioterapia aplicada à estética e saiba como ele pode revolucionar sua carreira na área da beleza."
 pubDate: "2026-12-24"
-heroImage: "/images/anatomia-de-uma-certificacao-de-elite-o-que-esperar-de-um-curso-de-ozonioterapia.jpg"
+heroImage: "https://images.pexels.com/photos/30550675/pexels-photo-30550675.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia estética"
   - "certificação ozonioterapia"

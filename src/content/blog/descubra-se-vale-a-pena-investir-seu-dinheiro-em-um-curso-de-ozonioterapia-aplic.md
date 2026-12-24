@@ -2,7 +2,7 @@
 title: "Descubra se vale a pena investir seu dinheiro em um curso de ozonioterapia aplicado a estética este ano"
 description: "Descubra se vale a pena investir seu dinheiro em um curso de ozonioterapia aplicado a estética este ano"
 pubDate: "2026-12-24"
-heroImage: "/images/descubra-se-vale-a-pena-investir-seu-dinheiro-em-um-curso-de-ozonioterapia-aplic.jpg"
+heroImage: "https://images.pexels.com/photos/30220079/pexels-photo-30220079.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Ozonioterapia"
   - "Estética"

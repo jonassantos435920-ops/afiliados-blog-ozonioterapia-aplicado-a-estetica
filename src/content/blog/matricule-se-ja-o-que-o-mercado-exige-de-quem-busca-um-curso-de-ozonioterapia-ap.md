@@ -2,7 +2,7 @@
 title: "Matricule-se já: o que o mercado exige de quem busca um curso de ozonioterapia aplicado a estética"
 description: "Matricule-se já: o que o mercado exige de quem busca um curso de ozonioterapia aplicado a estética"
 pubDate: "2026-12-24"
-heroImage: "/images/matricule-se-ja-o-que-o-mercado-exige-de-quem-busca-um-curso-de-ozonioterapia-ap.jpg"
+heroImage: "https://images.pexels.com/photos/37273224/pexels-photo-37273224.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia estética"
   - "cursos especializados saúde"

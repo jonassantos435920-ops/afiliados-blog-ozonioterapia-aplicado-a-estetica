@@ -2,7 +2,7 @@
 title: "Agenda lotada: a estratégia secreta ensinada no melhor curso de ozonioterapia aplicado a estética"
 description: "Descubra como otimizar sua agenda e aumentar seus rendimentos com o curso de ozonioterapia aplicada à estética. Aprenda a estratégia secreta dos profissionais bem-sucedidos."
 pubDate: "2026-12-24"
-heroImage: "/images/agenda-lotada-a-estrategia-secreta-ensinada-no-melhor-curso-de-ozonioterapia-apl.jpg"
+heroImage: "https://images.pexels.com/photos/34046213/pexels-photo-34046213.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "estética"

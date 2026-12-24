@@ -2,7 +2,7 @@
 title: "Checklist imperdível para avaliar a qualidade técnica de um curso de ozonioterapia aplicado a estética"
 description: "Checklist imperdível para avaliar a qualidade técnica de um curso de ozonioterapia aplicado a estética"
 pubDate: "2026-12-24"
-heroImage: "/images/checklist-imperdivel-para-avaliar-a-qualidade-tecnica-de-um-curso-de-ozonioterap.jpg"
+heroImage: "https://images.pexels.com/photos/29648643/pexels-photo-29648643.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia estética"
   - "cursos ozonioterapia"

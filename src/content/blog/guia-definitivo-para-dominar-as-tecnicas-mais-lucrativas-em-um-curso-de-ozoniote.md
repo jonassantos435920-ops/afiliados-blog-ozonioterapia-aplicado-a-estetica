@@ -2,7 +2,7 @@
 title: "Guia definitivo para dominar as técnicas mais lucrativas em um curso de ozonioterapia aplicado a estética"
 description: "Guia definitivo para dominar as técnicas mais lucrativas em um curso de ozonioterapia aplicado a estética"
 pubDate: "2026-12-24"
-heroImage: "/images/guia-definitivo-para-dominar-as-tecnicas-mais-lucrativas-em-um-curso-de-ozoniote.jpg"
+heroImage: "https://images.pexels.com/photos/14857241/pexels-photo-14857241.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia estetica"
   - "curso ozonio terapêutico"

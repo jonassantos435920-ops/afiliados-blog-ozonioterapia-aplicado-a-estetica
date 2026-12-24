@@ -2,7 +2,7 @@
 title: "Comparativo implacável: curso de ozonioterapia aplicado a estética presencial versus EAD"
 description: "Comparativo implacável: curso de ozonioterapia aplicado a estética presencial versus EAD"
 pubDate: "2026-12-24"
-heroImage: "/images/comparativo-implacavel-curso-de-ozonioterapia-aplicado-a-estetica-presencial-ver.jpg"
+heroImage: "https://images.pexels.com/photos/33756692/pexels-photo-33756692.png?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "curso ozonioterapia"
   - "ozonioterapia estética"

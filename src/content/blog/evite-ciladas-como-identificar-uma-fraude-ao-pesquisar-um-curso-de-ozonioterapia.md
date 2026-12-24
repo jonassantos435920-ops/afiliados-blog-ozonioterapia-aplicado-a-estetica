@@ -2,7 +2,7 @@
 title: "Evite ciladas: como identificar uma fraude ao pesquisar um curso de ozonioterapia aplicado a estética"
 description: "Evite ciladas: como identificar uma fraude ao pesquisar um curso de ozonioterapia aplicado a estética"
 pubDate: "2026-12-24"
-heroImage: "/images/evite-ciladas-como-identificar-uma-fraude-ao-pesquisar-um-curso-de-ozonioterapia.jpg"
+heroImage: "https://images.pexels.com/photos/5934213/pexels-photo-5934213.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "cursos online"

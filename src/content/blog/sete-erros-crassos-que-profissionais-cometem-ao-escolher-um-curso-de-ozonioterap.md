@@ -2,7 +2,7 @@
 title: "Sete erros crassos que profissionais cometem ao escolher um curso de ozonioterapia aplicado a estética"
 description: "Sete erros crassos que profissionais cometem ao escolher um curso de ozonioterapia aplicado a estética"
 pubDate: "2026-12-24"
-heroImage: "/images/sete-erros-crassos-que-profissionais-cometem-ao-escolher-um-curso-de-ozonioterap.jpg"
+heroImage: "https://images.pexels.com/photos/7446682/pexels-photo-7446682.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "sete"
   - "erros"

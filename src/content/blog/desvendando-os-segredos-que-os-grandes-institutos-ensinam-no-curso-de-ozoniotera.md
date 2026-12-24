@@ -2,7 +2,7 @@
 title: "Desvendando os segredos que os grandes institutos ensinam no curso de ozonioterapia aplicado a estética"
 description: "Desvendando os segredos que os grandes institutos ensinam no curso de ozonioterapia aplicado a estética"
 pubDate: "2026-12-24"
-heroImage: "/images/desvendando-os-segredos-que-os-grandes-institutos-ensinam-no-curso-de-ozoniotera.jpg"
+heroImage: "https://images.pexels.com/photos/36531836/pexels-photo-36531836.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "tratamento estético"

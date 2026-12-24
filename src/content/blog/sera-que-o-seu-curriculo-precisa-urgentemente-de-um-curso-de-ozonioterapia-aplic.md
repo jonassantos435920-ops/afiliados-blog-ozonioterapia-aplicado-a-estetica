@@ -2,7 +2,7 @@
 title: "Será que o seu currículo precisa urgentemente de um curso de ozonioterapia aplicado a estética?"
 description: "Será que o seu currículo precisa urgentemente de um curso de ozonioterapia aplicado a estética?"
 pubDate: "2026-12-24"
-heroImage: "/images/sera-que-o-seu-curriculo-precisa-urgentemente-de-um-curso-de-ozonioterapia-aplic.jpg"
+heroImage: "https://images.pexels.com/photos/11816686/pexels-photo-11816686.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Ozonioterapia"
   - "Estética"

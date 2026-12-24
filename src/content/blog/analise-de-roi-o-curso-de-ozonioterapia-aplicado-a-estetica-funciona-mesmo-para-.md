@@ -2,7 +2,7 @@
 title: "Análise de ROI: o curso de ozonioterapia aplicado a estética funciona mesmo para faturar mais?"
 description: "Análise de ROI: o curso de ozonioterapia aplicado a estética funciona mesmo para faturar mais?"
 pubDate: "2026-12-24"
-heroImage: "/images/analise-de-roi-o-curso-de-ozonioterapia-aplicado-a-estetica-funciona-mesmo-para-.jpg"
+heroImage: "https://images.pexels.com/photos/37240355/pexels-photo-37240355.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "estética"

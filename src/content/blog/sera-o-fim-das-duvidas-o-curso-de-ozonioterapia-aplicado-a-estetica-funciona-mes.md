@@ -2,7 +2,7 @@
 title: "Será o fim das dúvidas? O curso de ozonioterapia aplicado a estética funciona mesmo na harmonização?"
 description: "Será o fim das dúvidas? O curso de ozonioterapia aplicado a estética funciona mesmo na harmonização?"
 pubDate: "2026-12-24"
-heroImage: "/images/sera-o-fim-das-duvidas-o-curso-de-ozonioterapia-aplicado-a-estetica-funciona-mes.jpg"
+heroImage: "https://images.pexels.com/photos/33249718/pexels-photo-33249718.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "estética"

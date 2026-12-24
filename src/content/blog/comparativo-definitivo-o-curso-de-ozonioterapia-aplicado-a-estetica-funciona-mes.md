@@ -2,7 +2,7 @@
 title: "Comparativo definitivo: o curso de ozonioterapia aplicado a estética funciona mesmo comparado a outros métodos?"
 description: "Comparativo definitivo: o curso de ozonioterapia aplicado a estética funciona mesmo comparado a outros métodos?"
 pubDate: "2026-12-24"
-heroImage: "/images/comparativo-definitivo-o-curso-de-ozonioterapia-aplicado-a-estetica-funciona-mes.jpg"
+heroImage: "https://images.pexels.com/photos/14857241/pexels-photo-14857241.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "estética"

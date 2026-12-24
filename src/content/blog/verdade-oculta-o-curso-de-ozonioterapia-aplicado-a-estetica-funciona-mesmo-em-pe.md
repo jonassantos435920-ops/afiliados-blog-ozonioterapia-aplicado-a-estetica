@@ -2,7 +2,7 @@
 title: "Verdade oculta: o curso de ozonioterapia aplicado a estética funciona mesmo em peles maduras?"
 description: "Verdade oculta: o curso de ozonioterapia aplicado a estética funciona mesmo em peles maduras?"
 pubDate: "2026-12-24"
-heroImage: "/images/verdade-oculta-o-curso-de-ozonioterapia-aplicado-a-estetica-funciona-mesmo-em-pe.jpg"
+heroImage: "https://images.pexels.com/photos/31613321/pexels-photo-31613321.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "estética avançada"

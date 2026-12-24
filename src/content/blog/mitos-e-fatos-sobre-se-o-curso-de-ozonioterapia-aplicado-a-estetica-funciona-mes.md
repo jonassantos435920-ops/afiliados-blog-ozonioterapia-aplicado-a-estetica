@@ -2,7 +2,7 @@
 title: "Mitos e fatos sobre se o curso de ozonioterapia aplicado a estética funciona mesmo na clínica"
 description: "Mitos e fatos sobre se o curso de ozonioterapia aplicado a estética funciona mesmo na clínica"
 pubDate: "2026-12-24"
-heroImage: "/images/mitos-e-fatos-sobre-se-o-curso-de-ozonioterapia-aplicado-a-estetica-funciona-mes.jpg"
+heroImage: "https://images.pexels.com/photos/37079563/pexels-photo-37079563.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "estética"

@@ -2,7 +2,7 @@
 title: "Descubra se o curso de ozonioterapia aplicado a estética funciona mesmo através de dados clínicos"
 description: "Descubra se o curso de ozonioterapia aplicado a estética funciona mesmo através de dados clínicos"
 pubDate: "2026-12-24"
-heroImage: "/images/descubra-se-o-curso-de-ozonioterapia-aplicado-a-estetica-funciona-mesmo-atraves-.jpg"
+heroImage: "https://images.pexels.com/photos/31613326/pexels-photo-31613326.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "estética"
   - "ozonoterapia"

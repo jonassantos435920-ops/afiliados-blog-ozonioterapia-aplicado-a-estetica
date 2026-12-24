@@ -2,7 +2,7 @@
 title: "Avaliação sem filtros: o curso de ozonioterapia aplicado a estética funciona mesmo no dia a dia?"
 description: "Avaliação sem filtros: o curso de ozonioterapia aplicado a estética funciona mesmo no dia a dia?"
 pubDate: "2026-12-24"
-heroImage: "/images/avaliacao-sem-filtros-o-curso-de-ozonioterapia-aplicado-a-estetica-funciona-mesm.jpg"
+heroImage: "https://images.pexels.com/photos/36338420/pexels-photo-36338420.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "estética"

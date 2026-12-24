@@ -2,7 +2,7 @@
 title: "Desvendando a matriz curricular: o curso de ozonioterapia aplicado a estética funciona mesmo?"
 description: "Desvendando a matriz curricular: o curso de ozonioterapia aplicado a estética funciona mesmo?"
 pubDate: "2026-12-24"
-heroImage: "/images/desvendando-a-matriz-curricular-o-curso-de-ozonioterapia-aplicado-a-estetica-fun.jpg"
+heroImage: "https://images.pexels.com/photos/31048357/pexels-photo-31048357.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "estética"

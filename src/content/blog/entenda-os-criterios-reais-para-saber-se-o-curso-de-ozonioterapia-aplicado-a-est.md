@@ -2,7 +2,7 @@
 title: "Entenda os critérios reais para saber se o curso de ozonioterapia aplicado a estética funciona mesmo"
 description: "Descubra se o curso de ozonioterapia aplicado à estética é eficaz e como escolher a opção certa para você. Leia agora!"
 pubDate: "2026-12-24"
-heroImage: "/images/entenda-os-criterios-reais-para-saber-se-o-curso-de-ozonioterapia-aplicado-a-est.jpg"
+heroImage: "https://images.pexels.com/photos/11251719/pexels-photo-11251719.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "estética"

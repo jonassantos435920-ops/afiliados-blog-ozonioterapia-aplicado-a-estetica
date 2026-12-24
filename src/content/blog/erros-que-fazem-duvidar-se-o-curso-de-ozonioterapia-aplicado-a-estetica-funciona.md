@@ -2,7 +2,7 @@
 title: "Erros que fazem duvidar se o curso de ozonioterapia aplicado a estética funciona mesmo"
 description: "Erros que fazem duvidar se o curso de ozonioterapia aplicado a estética funciona mesmo"
 pubDate: "2026-12-24"
-heroImage: "/images/erros-que-fazem-duvidar-se-o-curso-de-ozonioterapia-aplicado-a-estetica-funciona.jpg"
+heroImage: "https://images.pexels.com/photos/7108259/pexels-photo-7108259.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "curso de ozonioterapia aplicada à estética"

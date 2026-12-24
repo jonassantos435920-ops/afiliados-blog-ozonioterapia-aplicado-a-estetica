@@ -2,7 +2,7 @@
 title: "Revelado o segredo por trás de saber se o curso de ozonioterapia aplicado a estética funciona mesmo"
 description: "Revelado o segredo por trás de saber se o curso de ozonioterapia aplicado a estética funciona mesmo"
 pubDate: "2026-12-24"
-heroImage: "/images/revelado-o-segredo-por-tras-de-saber-se-o-curso-de-ozonioterapia-aplicado-a-este.jpg"
+heroImage: "https://images.pexels.com/photos/16122138/pexels-photo-16122138.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "estética"

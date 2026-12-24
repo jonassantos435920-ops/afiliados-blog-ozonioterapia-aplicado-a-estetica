@@ -2,7 +2,7 @@
 title: "Passo a passo para comprovar se o curso de ozonioterapia aplicado a estética funciona mesmo"
 description: "Passo a passo para comprovar se o curso de ozonioterapia aplicado a estética funciona mesmo"
 pubDate: "2026-12-24"
-heroImage: "/images/passo-a-passo-para-comprovar-se-o-curso-de-ozonioterapia-aplicado-a-estetica-fun.jpg"
+heroImage: "https://images.pexels.com/photos/11816686/pexels-photo-11816686.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "curso de ozonioterapia"

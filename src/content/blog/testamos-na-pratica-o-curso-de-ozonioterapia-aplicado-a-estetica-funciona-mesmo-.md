@@ -2,7 +2,7 @@
 title: "Testamos na prática: o curso de ozonioterapia aplicado a estética funciona mesmo para rejuvenescimento?"
 description: "Descubra se o curso de ozonioterapia é realmente eficaz para rejuvenescimento facial. Conheça as vantagens, desvantagens e dicas valiosas antes da compra."
 pubDate: "2026-12-24"
-heroImage: "/images/testamos-na-pratica-o-curso-de-ozonioterapia-aplicado-a-estetica-funciona-mesmo-.jpg"
+heroImage: "https://images.pexels.com/photos/39303923/pexels-photo-39303923.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia estética"
   - "rejuvenescimento facial"

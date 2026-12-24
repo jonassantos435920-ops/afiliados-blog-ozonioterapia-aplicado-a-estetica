@@ -2,7 +2,7 @@
 title: "Fator de conversão: o curso de ozonioterapia aplicado a estética funciona mesmo para fidelizar clientes?"
 description: "Fator de conversão: o curso de ozonioterapia aplicado a estética funciona mesmo para fidelizar clientes?"
 pubDate: "2026-12-24"
-heroImage: "/images/fator-de-conversao-o-curso-de-ozonioterapia-aplicado-a-estetica-funciona-mesmo-p.jpg"
+heroImage: "https://images.pexels.com/photos/7446682/pexels-photo-7446682.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "estética"

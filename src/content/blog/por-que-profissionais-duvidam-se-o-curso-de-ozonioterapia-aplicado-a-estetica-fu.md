@@ -2,7 +2,7 @@
 title: "Por que profissionais duvidam se o curso de ozonioterapia aplicado a estética funciona mesmo?"
 description: "Por que profissionais duvidam se o curso de ozonioterapia aplicado a estética funciona mesmo?"
 pubDate: "2026-12-24"
-heroImage: "/images/por-que-profissionais-duvidam-se-o-curso-de-ozonioterapia-aplicado-a-estetica-fu.jpg"
+heroImage: "https://images.pexels.com/photos/31613321/pexels-photo-31613321.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "curso ozonoterapia estética"

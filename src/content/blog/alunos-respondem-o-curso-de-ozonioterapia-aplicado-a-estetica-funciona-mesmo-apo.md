@@ -2,7 +2,7 @@
 title: "Alunos respondem: o curso de ozonioterapia aplicado a estética funciona mesmo após a formatura?"
 description: "Alunos respondem: o curso de ozonioterapia aplicado a estética funciona mesmo após a formatura?"
 pubDate: "2026-12-24"
-heroImage: "/images/alunos-respondem-o-curso-de-ozonioterapia-aplicado-a-estetica-funciona-mesmo-apo.jpg"
+heroImage: "https://images.pexels.com/photos/7092540/pexels-photo-7092540.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "curso de estética"

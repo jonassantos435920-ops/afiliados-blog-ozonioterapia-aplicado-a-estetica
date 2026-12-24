@@ -2,7 +2,7 @@
 title: "Investigamos a fundo: o curso de ozonioterapia aplicado a estética funciona mesmo ou é mito?"
 description: "Investigamos a fundo: o curso de ozonioterapia aplicado a estética funciona mesmo ou é mito?"
 pubDate: "2026-12-24"
-heroImage: "/images/investigamos-a-fundo-o-curso-de-ozonioterapia-aplicado-a-estetica-funciona-mesmo.jpg"
+heroImage: "https://images.pexels.com/photos/11816686/pexels-photo-11816686.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia estética"
   - "saúde e beleza"

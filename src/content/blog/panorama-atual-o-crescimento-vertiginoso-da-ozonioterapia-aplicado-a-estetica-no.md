@@ -2,7 +2,7 @@
 title: "Panorama atual: o crescimento vertiginoso da ozonioterapia aplicado a estética no Brasil"
 description: "Panorama atual: o crescimento vertiginoso da ozonioterapia aplicado a estética no Brasil"
 pubDate: "2026-12-24"
-heroImage: "/images/panorama-atual-o-crescimento-vertiginoso-da-ozonioterapia-aplicado-a-estetica-no.jpg"
+heroImage: "https://images.pexels.com/photos/36338411/pexels-photo-36338411.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "panorama"
   - "atual"

@@ -2,7 +2,7 @@
 title: "Descubra o protocolo ideal de ozonioterapia aplicado a estética para combater a flacidez corporal"
 description: "Descubra o protocolo ideal de ozonioterapia aplicado a estética para combater a flacidez corporal"
 pubDate: "2026-12-24"
-heroImage: "/images/descubra-o-protocolo-ideal-de-ozonioterapia-aplicado-a-estetica-para-combater-a-.jpg"
+heroImage: "https://images.pexels.com/photos/10187145/pexels-photo-10187145.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Ozonioterapia Estética"
   - "Combate à Flacidez Corporal"

@@ -2,7 +2,7 @@
 title: "Investigando a fundo os efeitos colaterais da ozonioterapia aplicado a estética na pele sensível"
 description: "Investigando a fundo os efeitos colaterais da ozonioterapia aplicado a estética na pele sensível"
 pubDate: "2026-12-24"
-heroImage: "/images/investigando-a-fundo-os-efeitos-colaterais-da-ozonioterapia-aplicado-a-estetica-.jpg"
+heroImage: "https://images.pexels.com/photos/11589239/pexels-photo-11589239.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "cuidados com a pele sensível"

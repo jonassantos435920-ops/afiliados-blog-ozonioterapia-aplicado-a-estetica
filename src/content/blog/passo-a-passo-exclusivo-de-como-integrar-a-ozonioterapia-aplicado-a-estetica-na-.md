@@ -2,7 +2,7 @@
 title: "Passo a passo exclusivo de como integrar a ozonioterapia aplicado a estética na sua rotina de beleza"
 description: "Passo a passo exclusivo de como integrar a ozonioterapia aplicado a estética na sua rotina de beleza"
 pubDate: "2026-12-24"
-heroImage: "/images/passo-a-passo-exclusivo-de-como-integrar-a-ozonioterapia-aplicado-a-estetica-na-.jpg"
+heroImage: "https://images.pexels.com/photos/12940862/pexels-photo-12940862.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia estética"
   - "aparelhos de ozônio"

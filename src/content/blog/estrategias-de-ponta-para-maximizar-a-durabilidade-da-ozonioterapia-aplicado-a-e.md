@@ -2,7 +2,7 @@
 title: "Estratégias de ponta para maximizar a durabilidade da ozonioterapia aplicado a estética"
 description: "Estratégias de ponta para maximizar a durabilidade da ozonioterapia aplicado a estética"
 pubDate: "2026-12-24"
-heroImage: "/images/estrategias-de-ponta-para-maximizar-a-durabilidade-da-ozonioterapia-aplicado-a-e.jpg"
+heroImage: "https://images.pexels.com/photos/32900156/pexels-photo-32900156.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia estética"
   - "durabilidade tratamento ozônio"

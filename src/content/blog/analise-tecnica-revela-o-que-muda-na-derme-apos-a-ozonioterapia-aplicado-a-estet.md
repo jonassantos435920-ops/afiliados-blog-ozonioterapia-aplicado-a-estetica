@@ -2,7 +2,7 @@
 title: "Análise técnica revela o que muda na derme após a ozonioterapia aplicado a estética"
 description: "Análise técnica revela o que muda na derme após a ozonioterapia aplicado a estética"
 pubDate: "2026-12-24"
-heroImage: "/images/analise-tecnica-revela-o-que-muda-na-derme-apos-a-ozonioterapia-aplicado-a-estet.jpg"
+heroImage: "https://images.pexels.com/photos/10192208/pexels-photo-10192208.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia estética"
   - "rejuvenescimento cutâneo"

@@ -2,7 +2,7 @@
 title: "Por que a ozonioterapia aplicado a estética virou o segredo mais bem guardado dos dermatologistas?"
 description: "Por que a ozonioterapia aplicado a estética virou o segredo mais bem guardado dos dermatologistas?"
 pubDate: "2026-12-24"
-heroImage: "/images/por-que-a-ozonioterapia-aplicado-a-estetica-virou-o-segredo-mais-bem-guardado-do.jpg"
+heroImage: "https://images.pexels.com/photos/16131216/pexels-photo-16131216.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "dermatologia"

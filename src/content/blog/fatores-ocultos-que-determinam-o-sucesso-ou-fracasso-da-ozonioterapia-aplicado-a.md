@@ -2,7 +2,7 @@
 title: "Fatores ocultos que determinam o sucesso ou fracasso da ozonioterapia aplicado a estética"
 description: "Fatores ocultos que determinam o sucesso ou fracasso da ozonioterapia aplicado a estética"
 pubDate: "2026-12-24"
-heroImage: "/images/fatores-ocultos-que-determinam-o-sucesso-ou-fracasso-da-ozonioterapia-aplicado-a.jpg"
+heroImage: "https://images.pexels.com/photos/16131216/pexels-photo-16131216.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia estética"
   - "saúde e beleza"

@@ -2,7 +2,7 @@
 title: "Tudo o que os manuais tradicionais esqueceram de mencionar sobre ozonioterapia aplicado a estética"
 description: "Tudo o que os manuais tradicionais esqueceram de mencionar sobre ozonioterapia aplicado a estética"
 pubDate: "2026-12-24"
-heroImage: "/images/tudo-o-que-os-manuais-tradicionais-esqueceram-de-mencionar-sobre-ozonioterapia-a.jpg"
+heroImage: "https://images.pexels.com/photos/40061671/pexels-photo-40061671.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonoterapia"
   - "bem-estar"

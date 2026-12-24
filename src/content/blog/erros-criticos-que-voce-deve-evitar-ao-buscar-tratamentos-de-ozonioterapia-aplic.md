@@ -2,7 +2,7 @@
 title: "Erros críticos que você deve evitar ao buscar tratamentos de ozonioterapia aplicado a estética"
 description: "Erros críticos que você deve evitar ao buscar tratamentos de ozonioterapia aplicado a estética"
 pubDate: "2026-12-24"
-heroImage: "/images/erros-criticos-que-voce-deve-evitar-ao-buscar-tratamentos-de-ozonioterapia-aplic.jpg"
+heroImage: "https://images.pexels.com/photos/7446682/pexels-photo-7446682.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia estética"
   - "tratamento com ozônio"

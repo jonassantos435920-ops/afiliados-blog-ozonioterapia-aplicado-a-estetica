@@ -2,7 +2,7 @@
 title: "Checklist avançado para avaliar a segurança da ozonioterapia aplicado a estética antes de fechar pacote"
 description: "Checklist avançado para avaliar a segurança da ozonioterapia aplicado a estética antes de fechar pacote"
 pubDate: "2026-12-24"
-heroImage: "/images/checklist-avancado-para-avaliar-a-seguranca-da-ozonioterapia-aplicado-a-estetica.jpg"
+heroImage: "https://images.pexels.com/photos/7089620/pexels-photo-7089620.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Ozonioterapia Estética"
   - "Segurança Terapias Oxigênio"

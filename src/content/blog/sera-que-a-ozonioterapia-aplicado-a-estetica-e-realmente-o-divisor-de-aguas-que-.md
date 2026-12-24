@@ -2,7 +2,7 @@
 title: "Será que a ozonioterapia aplicado a estética é realmente o divisor de águas que prometem?"
 description: "Será que a ozonioterapia aplicado a estética é realmente o divisor de águas que prometem?"
 pubDate: "2026-12-24"
-heroImage: "/images/sera-que-a-ozonioterapia-aplicado-a-estetica-e-realmente-o-divisor-de-aguas-que-.jpg"
+heroImage: "https://images.pexels.com/photos/27271452/pexels-photo-27271452.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia estética"
   - "tratamentos inovadores em estética"

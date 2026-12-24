@@ -2,7 +2,7 @@
 title: "Perguntas frequentes respondidas por especialistas sobre a ozonioterapia aplicado a estética"
 description: "Perguntas frequentes respondidas por especialistas sobre a ozonioterapia aplicado a estética"
 pubDate: "2026-12-24"
-heroImage: "/images/perguntas-frequentes-respondidas-por-especialistas-sobre-a-ozonioterapia-aplicad.jpg"
+heroImage: "https://images.pexels.com/photos/221164/pexels-photo-221164.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "estética moderna"

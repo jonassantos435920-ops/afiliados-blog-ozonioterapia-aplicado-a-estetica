@@ -2,7 +2,7 @@
 title: "Radiografia completa de uma sessão padrão de ozonioterapia aplicado a estética"
 description: "Radiografia completa de uma sessão padrão de ozonioterapia aplicado a estética"
 pubDate: "2026-12-24"
-heroImage: "/images/radiografia-completa-de-uma-sessao-padrao-de-ozonioterapia-aplicado-a-estetica.jpg"
+heroImage: "https://images.pexels.com/photos/6528862/pexels-photo-6528862.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "estética facial"

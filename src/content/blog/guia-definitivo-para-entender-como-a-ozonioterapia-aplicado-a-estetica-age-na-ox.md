@@ -2,7 +2,7 @@
 title: "Guia definitivo para entender como a ozonioterapia aplicado a estética age na oxigenação dos tecidos"
 description: "Guia definitivo para entender como a ozonioterapia aplicado a estética age na oxigenação dos tecidos"
 pubDate: "2026-12-24"
-heroImage: "/images/guia-definitivo-para-entender-como-a-ozonioterapia-aplicado-a-estetica-age-na-ox.jpg"
+heroImage: "https://images.pexels.com/photos/30510444/pexels-photo-30510444.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "rejuvenescimento da pele"

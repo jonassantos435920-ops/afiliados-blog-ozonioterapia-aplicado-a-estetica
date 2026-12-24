@@ -2,7 +2,7 @@
 title: "Avaliação crítica: a ozonioterapia aplicado a estética cumpre o que promete contra celulite?"
 description: "Avaliação crítica: a ozonioterapia aplicado a estética cumpre o que promete contra celulite?"
 pubDate: "2026-12-24"
-heroImage: "/images/avaliacao-critica-a-ozonioterapia-aplicado-a-estetica-cumpre-o-que-promete-contr.jpg"
+heroImage: "https://images.pexels.com/photos/10187145/pexels-photo-10187145.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "celulite"

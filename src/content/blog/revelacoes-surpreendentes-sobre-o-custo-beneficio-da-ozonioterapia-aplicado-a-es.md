@@ -2,7 +2,7 @@
 title: "Revelações surpreendentes sobre o custo-benefício da ozonioterapia aplicado a estética nas grandes clínicas"
 description: "Revelações surpreendentes sobre o custo-benefício da ozonioterapia aplicado a estética nas grandes clínicas"
 pubDate: "2026-12-24"
-heroImage: "/images/revelacoes-surpreendentes-sobre-o-custo-beneficio-da-ozonioterapia-aplicado-a-es.jpg"
+heroImage: "https://images.pexels.com/photos/10192208/pexels-photo-10192208.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia estética"
   - "rejuvenescimento facial"

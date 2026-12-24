@@ -2,7 +2,7 @@
 title: "Desvendando mitos e verdades sobre a ozonioterapia aplicado a estética em protocolos faciais"
 description: "Desvendando mitos e verdades sobre a ozonioterapia aplicado a estética em protocolos faciais"
 pubDate: "2026-12-24"
-heroImage: "/images/desvendando-mitos-e-verdades-sobre-a-ozonioterapia-aplicado-a-estetica-em-protoc.jpg"
+heroImage: "https://images.pexels.com/photos/37229305/pexels-photo-37229305.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "estética facial"

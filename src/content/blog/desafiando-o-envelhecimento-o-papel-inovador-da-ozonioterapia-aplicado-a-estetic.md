@@ -2,7 +2,7 @@
 title: "Desafiando o envelhecimento: o papel inovador da ozonioterapia aplicado a estética hoje"
 description: "Desafiando o envelhecimento: o papel inovador da ozonioterapia aplicado a estética hoje"
 pubDate: "2026-12-24"
-heroImage: "/images/desafiando-o-envelhecimento-o-papel-inovador-da-ozonioterapia-aplicado-a-estetic.jpg"
+heroImage: "https://images.pexels.com/photos/7582564/pexels-photo-7582564.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "estética"
   - "rejuvenescimento"

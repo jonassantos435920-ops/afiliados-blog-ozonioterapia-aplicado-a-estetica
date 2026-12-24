@@ -2,7 +2,7 @@
 title: "Entenda de vez o mecanismo molecular da ozonioterapia aplicado a estética na renovação celular"
 description: "Entenda de vez o mecanismo molecular da ozonioterapia aplicado a estética na renovação celular"
 pubDate: "2026-12-24"
-heroImage: "/images/entenda-de-vez-o-mecanismo-molecular-da-ozonioterapia-aplicado-a-estetica-na-ren.jpg"
+heroImage: "https://images.pexels.com/photos/11516492/pexels-photo-11516492.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia estética"
   - "renovação celular"

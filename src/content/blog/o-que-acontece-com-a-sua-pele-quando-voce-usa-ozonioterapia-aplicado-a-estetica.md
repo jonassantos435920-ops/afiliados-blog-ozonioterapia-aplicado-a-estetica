@@ -2,7 +2,7 @@
 title: "O que acontece com a sua pele quando você usa ozonioterapia aplicado a estética"
 description: "O que acontece com a sua pele quando você usa ozonioterapia aplicado a estética"
 pubDate: "2026-12-24"
-heroImage: "/images/o-que-acontece-com-a-sua-pele-quando-voce-usa-ozonioterapia-aplicado-a-estetica.jpg"
+heroImage: "https://images.pexels.com/photos/13060606/pexels-photo-13060606.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia estética"
   - "ozônio para cuidado com a pele"

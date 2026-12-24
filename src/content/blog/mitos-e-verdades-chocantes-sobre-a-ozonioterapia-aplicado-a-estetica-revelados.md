@@ -2,7 +2,7 @@
 title: "Mitos e verdades chocantes sobre a ozonioterapia aplicado a estética revelados"
 description: "Mitos e verdades chocantes sobre a ozonioterapia aplicado a estética revelados"
 pubDate: "2026-12-24"
-heroImage: "/images/mitos-e-verdades-chocantes-sobre-a-ozonioterapia-aplicado-a-estetica-revelados.jpg"
+heroImage: "https://images.pexels.com/photos/33756692/pexels-photo-33756692.png?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonoterapia"
   - "tratamento estético"

@@ -2,7 +2,7 @@
 title: "Erros fatais que você comete ao ignorar a ozonioterapia aplicado a estética no seu protocolo"
 description: "Erros fatais que você comete ao ignorar a ozonioterapia aplicado a estética no seu protocolo"
 pubDate: "2026-12-24"
-heroImage: "/images/erros-fatais-que-voce-comete-ao-ignorar-a-ozonioterapia-aplicado-a-estetica-no-s.jpg"
+heroImage: "https://images.pexels.com/photos/8363153/pexels-photo-8363153.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "estética"

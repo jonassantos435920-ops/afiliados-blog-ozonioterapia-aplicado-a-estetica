@@ -2,7 +2,7 @@
 title: "Desafios e soluções na prática clínica da ozonioterapia aplicado a estética"
 description: "Desafios e soluções na prática clínica da ozonioterapia aplicado a estética"
 pubDate: "2026-12-24"
-heroImage: "/images/desafios-e-solucoes-na-pratica-clinica-da-ozonioterapia-aplicado-a-estetica.jpg"
+heroImage: "https://images.pexels.com/photos/36338411/pexels-photo-36338411.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia estética"
   - "desafios da ozonioterapia"

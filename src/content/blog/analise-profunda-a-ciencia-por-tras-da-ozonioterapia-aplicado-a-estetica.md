@@ -2,7 +2,7 @@
 title: "Análise profunda: a ciência por trás da ozonioterapia aplicado a estética"
 description: "Análise profunda: a ciência por trás da ozonioterapia aplicado a estética"
 pubDate: "2026-12-24"
-heroImage: "/images/analise-profunda-a-ciencia-por-tras-da-ozonioterapia-aplicado-a-estetica.jpg"
+heroImage: "https://images.pexels.com/photos/36338411/pexels-photo-36338411.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "estética facial"

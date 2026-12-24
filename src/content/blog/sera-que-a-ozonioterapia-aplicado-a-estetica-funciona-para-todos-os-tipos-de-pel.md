@@ -2,7 +2,7 @@
 title: "Será que a ozonioterapia aplicado a estética funciona para todos os tipos de pele?"
 description: "Será que a ozonioterapia aplicado a estética funciona para todos os tipos de pele?"
 pubDate: "2026-12-24"
-heroImage: "/images/sera-que-a-ozonioterapia-aplicado-a-estetica-funciona-para-todos-os-tipos-de-pel.jpg"
+heroImage: "https://images.pexels.com/photos/36338411/pexels-photo-36338411.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonoterapia"
   - "estetica"

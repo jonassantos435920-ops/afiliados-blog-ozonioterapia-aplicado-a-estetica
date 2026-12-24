@@ -2,7 +2,7 @@
 title: "Por que a ozonioterapia aplicado a estética virou febre entre os dermatologistas"
 description: "Por que a ozonioterapia aplicado a estética virou febre entre os dermatologistas"
 pubDate: "2026-12-24"
-heroImage: "/images/por-que-a-ozonioterapia-aplicado-a-estetica-virou-febre-entre-os-dermatologistas.jpg"
+heroImage: "https://images.pexels.com/photos/7446682/pexels-photo-7446682.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "estética"

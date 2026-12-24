@@ -2,7 +2,7 @@
 title: "Cuidado! Os perigos ocultos da ozonioterapia aplicado a estética sem supervisão"
 description: "Cuidado! Os perigos ocultos da ozonioterapia aplicado a estética sem supervisão"
 pubDate: "2026-12-24"
-heroImage: "/images/cuidado-os-perigos-ocultos-da-ozonioterapia-aplicado-a-estetica-sem-supervisao.jpg"
+heroImage: "https://images.pexels.com/photos/6191530/pexels-photo-6191530.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "estética"

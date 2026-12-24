@@ -2,7 +2,7 @@
 title: "Alquimia moderna: como a ozonioterapia aplicado a estética transforma rugas e manchas"
 description: "Alquimia moderna: como a ozonioterapia aplicado a estética transforma rugas e manchas"
 pubDate: "2026-12-24"
-heroImage: "/images/alquimia-moderna-como-a-ozonioterapia-aplicado-a-estetica-transforma-rugas-e-man.jpg"
+heroImage: "https://images.pexels.com/photos/34220538/pexels-photo-34220538.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "tratamento estético"

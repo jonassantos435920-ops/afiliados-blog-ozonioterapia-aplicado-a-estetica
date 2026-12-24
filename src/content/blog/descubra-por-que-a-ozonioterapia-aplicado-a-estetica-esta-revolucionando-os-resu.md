@@ -2,7 +2,7 @@
 title: "Descubra por que a ozonioterapia aplicado a estética está revolucionando os resultados"
 description: "Descubra por que a ozonioterapia aplicado a estética está revolucionando os resultados"
 pubDate: "2026-12-24"
-heroImage: "/images/descubra-por-que-a-ozonioterapia-aplicado-a-estetica-esta-revolucionando-os-resu.jpg"
+heroImage: "https://images.pexels.com/photos/3985316/pexels-photo-3985316.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "estética"

@@ -2,7 +2,7 @@
 title: "Transforme sua pele com estas 5 técnicas avançadas de ozonioterapia aplicado a estética"
 description: "Transforme sua pele com estas 5 técnicas avançadas de ozonioterapia aplicado a estética"
 pubDate: "2026-12-24"
-heroImage: "/images/transforme-sua-pele-com-estas-5-tecnicas-avancadas-de-ozonioterapia-aplicado-a-e.jpg"
+heroImage: "https://images.pexels.com/photos/36930637/pexels-photo-36930637.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "estética"
   - "ozonioterapia"

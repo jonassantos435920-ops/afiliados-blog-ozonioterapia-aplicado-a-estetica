@@ -2,7 +2,7 @@
 title: "Desvendando os bastidores da ozonioterapia aplicado a estética de alta performance"
 description: "Desvendando os bastidores da ozonioterapia aplicado a estética de alta performance"
 pubDate: "2026-12-24"
-heroImage: "/images/desvendando-os-bastidores-da-ozonioterapia-aplicado-a-estetica-de-alta-performan.jpg"
+heroImage: "https://images.pexels.com/photos/4716551/pexels-photo-4716551.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia estética"
   - "rejuvenescimento da pele"

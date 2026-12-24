@@ -2,7 +2,7 @@
 title: "Comparativo definitivo: tratamentos tradicionais versus ozonioterapia aplicado a estética"
 description: "Comparativo definitivo: tratamentos tradicionais versus ozonioterapia aplicado a estética"
 pubDate: "2026-12-24"
-heroImage: "/images/comparativo-definitivo-tratamentos-tradicionais-versus-ozonioterapia-aplicado-a-.jpg"
+heroImage: "https://images.pexels.com/photos/16131216/pexels-photo-16131216.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "tratamentos estéticos"

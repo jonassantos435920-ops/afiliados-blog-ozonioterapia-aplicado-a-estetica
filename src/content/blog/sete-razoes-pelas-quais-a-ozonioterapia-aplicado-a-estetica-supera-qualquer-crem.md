@@ -2,7 +2,7 @@
 title: "Sete razões pelas quais a ozonioterapia aplicado a estética supera qualquer creme caro"
 description: "Sete razões pelas quais a ozonioterapia aplicado a estética supera qualquer creme caro"
 pubDate: "2026-12-24"
-heroImage: "/images/sete-razoes-pelas-quais-a-ozonioterapia-aplicado-a-estetica-supera-qualquer-crem.jpg"
+heroImage: "https://images.pexels.com/photos/7582561/pexels-photo-7582561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "tratamento estético"

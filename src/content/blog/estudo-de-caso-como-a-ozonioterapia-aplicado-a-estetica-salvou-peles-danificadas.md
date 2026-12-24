@@ -2,7 +2,7 @@
 title: "Estudo de caso: como a ozonioterapia aplicado a estética salvou peles danificadas"
 description: "Estudo de caso: como a ozonioterapia aplicado a estética salvou peles danificadas"
 pubDate: "2026-12-24"
-heroImage: "/images/estudo-de-caso-como-a-ozonioterapia-aplicado-a-estetica-salvou-peles-danificadas.jpg"
+heroImage: "https://images.pexels.com/photos/7446682/pexels-photo-7446682.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Ozonioterapia Estética"
   - "Rejuvenescimento Facial"

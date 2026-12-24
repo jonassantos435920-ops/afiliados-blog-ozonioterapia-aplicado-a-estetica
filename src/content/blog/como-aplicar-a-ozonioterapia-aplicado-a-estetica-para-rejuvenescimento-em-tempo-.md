@@ -2,7 +2,7 @@
 title: "Como aplicar a ozonioterapia aplicado a estética para rejuvenescimento em tempo recorde"
 description: "Como aplicar a ozonioterapia aplicado a estética para rejuvenescimento em tempo recorde"
 pubDate: "2026-12-24"
-heroImage: "/images/como-aplicar-a-ozonioterapia-aplicado-a-estetica-para-rejuvenescimento-em-tempo-.jpg"
+heroImage: "https://images.pexels.com/photos/7582561/pexels-photo-7582561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "como"
   - "aplicar"

@@ -2,7 +2,7 @@
 title: "Guia prático de implementação da ozonioterapia aplicado a estética na sua rotina de beleza"
 description: "Guia prático de implementação da ozonioterapia aplicado a estética na sua rotina de beleza"
 pubDate: "2026-12-24"
-heroImage: "/images/guia-pratico-de-implementacao-da-ozonioterapia-aplicado-a-estetica-na-sua-rotina.jpg"
+heroImage: "https://images.pexels.com/photos/7984904/pexels-photo-7984904.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia estética"
   - "beleza natural"

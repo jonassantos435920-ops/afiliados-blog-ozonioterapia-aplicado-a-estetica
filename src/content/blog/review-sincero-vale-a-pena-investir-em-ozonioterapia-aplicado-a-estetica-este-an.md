@@ -2,7 +2,7 @@
 title: "Review sincero: vale a pena investir em ozonioterapia aplicado a estética este ano?"
 description: "Review sincero: vale a pena investir em ozonioterapia aplicado a estética este ano?"
 pubDate: "2026-12-24"
-heroImage: "/images/review-sincero-vale-a-pena-investir-em-ozonioterapia-aplicado-a-estetica-este-an.jpg"
+heroImage: "https://images.pexels.com/photos/7446682/pexels-photo-7446682.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "estética brasileira"

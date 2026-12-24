@@ -2,7 +2,7 @@
 title: "Radiância imediata: o poder oculto da ozonioterapia aplicado a estética facial"
 description: "Radiância imediata: o poder oculto da ozonioterapia aplicado a estética facial"
 pubDate: "2026-12-24"
-heroImage: "/images/radiancia-imediata-o-poder-oculto-da-ozonioterapia-aplicado-a-estetica-facial.jpg"
+heroImage: "https://images.pexels.com/photos/3762876/pexels-photo-3762876.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia estética facial"
   - "tratamentos anti-idade"

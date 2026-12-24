@@ -2,7 +2,7 @@
 title: "Tudo Que Mudou em Curso de ozonioterapia aplicado a estética onde comprar Nos Últimos Meses [2026]"
 description: "Tudo Que Mudou em Curso de ozonioterapia aplicado a estética onde comprar Nos Últimos Meses [2026]"
 pubDate: "2026-12-24"
-heroImage: "/images/tudo-que-mudou-em-curso-de-ozonioterapia-aplicado-a-estetica-onde-comprar-nos-ul.jpg"
+heroImage: "https://images.pexels.com/photos/33756693/pexels-photo-33756693.png?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "estética"

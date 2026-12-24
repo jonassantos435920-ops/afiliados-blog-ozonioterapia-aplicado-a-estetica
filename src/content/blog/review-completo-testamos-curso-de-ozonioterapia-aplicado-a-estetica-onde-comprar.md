@@ -2,7 +2,7 @@
 title: "Review Completo: Testamos Curso de ozonioterapia aplicado a estética onde comprar na Prática — Veja o Veredito"
 description: "Review Completo: Testamos Curso de ozonioterapia aplicado a estética onde comprar na Prática — Veja o Veredito"
 pubDate: "2026-12-24"
-heroImage: "/images/review-completo-testamos-curso-de-ozonioterapia-aplicado-a-estetica-onde-comprar.jpg"
+heroImage: "https://images.pexels.com/photos/6285353/pexels-photo-6285353.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "cursos de estética"

@@ -2,7 +2,7 @@
 title: "Como Comparar Especificações de Curso de ozonioterapia aplicado a estética onde comprar Sem Confusão"
 description: "Como Comparar Especificações de Curso de ozonioterapia aplicado a estética onde comprar Sem Confusão"
 pubDate: "2026-12-24"
-heroImage: "/images/como-comparar-especificacoes-de-curso-de-ozonioterapia-aplicado-a-estetica-onde-.jpg"
+heroImage: "https://images.pexels.com/photos/6629396/pexels-photo-6629396.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "saúde alternativa"

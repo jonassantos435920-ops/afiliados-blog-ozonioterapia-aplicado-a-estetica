@@ -2,7 +2,7 @@
 title: "Dicas Práticas para Aproveitar Curso de ozonioterapia aplicado a estética onde comprar por Muito Mais Tempo"
 description: "Dicas Práticas para Aproveitar Curso de ozonioterapia aplicado a estética onde comprar por Muito Mais Tempo"
 pubDate: "2026-12-24"
-heroImage: "/images/dicas-praticas-para-aproveitar-curso-de-ozonioterapia-aplicado-a-estetica-onde-c.jpg"
+heroImage: "https://images.pexels.com/photos/11816686/pexels-photo-11816686.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia estética"
   - "cursos de estética online"

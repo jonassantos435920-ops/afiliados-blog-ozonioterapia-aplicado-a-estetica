@@ -2,7 +2,7 @@
 title: "Veredito Final: Qual curso de ozonioterapia aplicado a estética onde comprar Vale Mais a Pena Comprar Hoje?"
 description: "Veredito Final: Qual curso de ozonioterapia aplicado a estética onde comprar Vale Mais a Pena Comprar Hoje?"
 pubDate: "2026-12-24"
-heroImage: "/images/veredito-final-qual-curso-de-ozonioterapia-aplicado-a-estetica-onde-comprar-vale.jpg"
+heroImage: "https://images.pexels.com/photos/33756693/pexels-photo-33756693.png?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Ozonioterapia Estética"
   - "Cursos Profissionais"

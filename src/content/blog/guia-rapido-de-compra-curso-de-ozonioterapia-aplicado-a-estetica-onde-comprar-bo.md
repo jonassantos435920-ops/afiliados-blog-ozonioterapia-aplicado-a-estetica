@@ -2,7 +2,7 @@
 title: "Guia Rápido de Compra: Curso de ozonioterapia aplicado a estética onde comprar Bom e Barato Existe?"
 description: "Guia Rápido de Compra: Curso de ozonioterapia aplicado a estética onde comprar Bom e Barato Existe?"
 pubDate: "2026-12-24"
-heroImage: "/images/guia-rapido-de-compra-curso-de-ozonioterapia-aplicado-a-estetica-onde-comprar-bo.jpg"
+heroImage: "https://images.pexels.com/photos/8554379/pexels-photo-8554379.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "guia"
   - "rapido"

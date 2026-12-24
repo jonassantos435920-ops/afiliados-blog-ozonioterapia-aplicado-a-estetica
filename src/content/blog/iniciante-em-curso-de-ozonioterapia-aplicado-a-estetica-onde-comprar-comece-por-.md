@@ -2,7 +2,7 @@
 title: "Iniciante em Curso de ozonioterapia aplicado a estética onde comprar? Comece por Este Roteiro Simples"
 description: "Iniciante em Curso de ozonioterapia aplicado a estética onde comprar? Comece por Este Roteiro Simples"
 pubDate: "2026-12-24"
-heroImage: "/images/iniciante-em-curso-de-ozonioterapia-aplicado-a-estetica-onde-comprar-comece-por-.jpg"
+heroImage: "https://images.pexels.com/photos/4541996/pexels-photo-4541996.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia estética"
   - "cursos especializados"

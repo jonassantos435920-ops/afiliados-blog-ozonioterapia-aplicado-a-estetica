@@ -2,7 +2,7 @@
 title: "Por que a ozonioterapia aplicado a estética está subvertendo os protocolos tradicionais de beleza"
 description: "Por que a ozonioterapia aplicado a estética está subvertendo os protocolos tradicionais de beleza"
 pubDate: "2026-12-24"
-heroImage: "/images/por-que-a-ozonioterapia-aplicado-a-estetica-esta-subvertendo-os-protocolos-tradi.jpg"
+heroImage: "https://images.pexels.com/photos/36930786/pexels-photo-36930786.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "tratamentos estéticos"

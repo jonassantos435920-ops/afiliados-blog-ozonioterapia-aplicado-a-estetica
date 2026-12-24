@@ -2,7 +2,7 @@
 title: "Manual de sobrevivência para pacientes: O que perguntar antes da ozonioterapia aplicado a estética"
 description: "Manual de sobrevivência para pacientes: O que perguntar antes da ozonioterapia aplicado a estética"
 pubDate: "2026-12-24"
-heroImage: "/images/manual-de-sobrevivencia-para-pacientes-o-que-perguntar-antes-da-ozonioterapia-ap.jpg"
+heroImage: "https://images.pexels.com/photos/7108224/pexels-photo-7108224.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "estética facial"

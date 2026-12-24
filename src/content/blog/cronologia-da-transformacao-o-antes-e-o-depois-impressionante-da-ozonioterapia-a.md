@@ -2,7 +2,7 @@
 title: "Cronologia da transformação: O antes e o depois impressionante da ozonioterapia aplicado a estética"
 description: "Cronologia da transformação: O antes e o depois impressionante da ozonioterapia aplicado a estética"
 pubDate: "2026-12-24"
-heroImage: "/images/cronologia-da-transformacao-o-antes-e-o-depois-impressionante-da-ozonioterapia-a.jpg"
+heroImage: "https://images.pexels.com/photos/33749313/pexels-photo-33749313.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "estética facial"

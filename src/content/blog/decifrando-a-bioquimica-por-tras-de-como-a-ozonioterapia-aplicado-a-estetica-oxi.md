@@ -2,7 +2,7 @@
 title: "Decifrando a bioquímica por trás de como a ozonioterapia aplicado a estética oxigena os tecidos"
 description: "Decifrando a bioquímica por trás de como a ozonioterapia aplicado a estética oxigena os tecidos"
 pubDate: "2026-12-24"
-heroImage: "/images/decifrando-a-bioquimica-por-tras-de-como-a-ozonioterapia-aplicado-a-estetica-oxi.jpg"
+heroImage: "https://images.pexels.com/photos/8851458/pexels-photo-8851458.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Ozonioterapia Estética"
   - "Bioquímica da Pele"

@@ -2,7 +2,7 @@
 title: "Checklist imperdível para potencializar os resultados da sua ozonioterapia aplicado a estética em casa"
 description: "Checklist imperdível para potencializar os resultados da sua ozonioterapia aplicado a estética em casa"
 pubDate: "2026-12-24"
-heroImage: "/images/checklist-imperdivel-para-potencializar-os-resultados-da-sua-ozonioterapia-aplic.jpg"
+heroImage: "https://images.pexels.com/photos/5208771/pexels-photo-5208771.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "estética caseira"

@@ -2,7 +2,7 @@
 title: "Foco na longevidade: Como a ozonioterapia aplicado a estética atua na prevenção do envelhecimento precoce"
 description: "Foco na longevidade: Como a ozonioterapia aplicado a estética atua na prevenção do envelhecimento precoce"
 pubDate: "2026-12-24"
-heroImage: "/images/foco-na-longevidade-como-a-ozonioterapia-aplicado-a-estetica-atua-na-prevencao-d.jpg"
+heroImage: "https://images.pexels.com/photos/8727477/pexels-photo-8727477.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Ozonioterapia"
   - "Envelhecimento precoce"

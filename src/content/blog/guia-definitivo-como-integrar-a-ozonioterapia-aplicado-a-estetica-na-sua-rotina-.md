@@ -2,7 +2,7 @@
 title: "Guia definitivo: Como integrar a ozonioterapia aplicado a estética na sua rotina de skincare avançado"
 description: "Guia definitivo: Como integrar a ozonioterapia aplicado a estética na sua rotina de skincare avançado"
 pubDate: "2026-12-24"
-heroImage: "/images/guia-definitivo-como-integrar-a-ozonioterapia-aplicado-a-estetica-na-sua-rotina-.jpg"
+heroImage: "https://images.pexels.com/photos/6080320/pexels-photo-6080320.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Ozonioterapia"
   - "Skincare Avançado"

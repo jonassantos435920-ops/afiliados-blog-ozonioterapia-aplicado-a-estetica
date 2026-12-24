@@ -2,7 +2,7 @@
 title: "Desmistificando o desconforto: A verdade nua e crua sobre a dor na ozonioterapia aplicado a estética"
 description: "Desmistificando o desconforto: A verdade nua e crua sobre a dor na ozonioterapia aplicado a estética"
 pubDate: "2026-12-24"
-heroImage: "/images/desmistificando-o-desconforto-a-verdade-nua-e-crua-sobre-a-dor-na-ozonioterapia-.jpg"
+heroImage: "https://images.pexels.com/photos/7298634/pexels-photo-7298634.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia estética"
   - "dor durante tratamento"

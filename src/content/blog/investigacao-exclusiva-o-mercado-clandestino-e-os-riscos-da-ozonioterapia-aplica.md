@@ -2,7 +2,7 @@
 title: "Investigação exclusiva: O mercado clandestino e os riscos da ozonioterapia aplicado a estética sem registro"
 description: "Investigação exclusiva: O mercado clandestino e os riscos da ozonioterapia aplicado a estética sem registro"
 pubDate: "2026-12-24"
-heroImage: "/images/investigacao-exclusiva-o-mercado-clandestino-e-os-riscos-da-ozonioterapia-aplica.jpg"
+heroImage: "https://images.pexels.com/photos/10481252/pexels-photo-10481252.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "investigacao"
   - "exclusiva"

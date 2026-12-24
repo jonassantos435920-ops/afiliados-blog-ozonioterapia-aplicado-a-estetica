@@ -2,7 +2,7 @@
 title: "Mitos e verdades implacáveis sobre a ozonioterapia aplicado a estética revelados por especialistas"
 description: "Mitos e verdades implacáveis sobre a ozonioterapia aplicado a estética revelados por especialistas"
 pubDate: "2026-12-24"
-heroImage: "/images/mitos-e-verdades-implacaveis-sobre-a-ozonioterapia-aplicado-a-estetica-revelados.jpg"
+heroImage: "https://images.pexels.com/photos/29692114/pexels-photo-29692114.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "estética"

@@ -2,7 +2,7 @@
 title: "Alquimia celular: A fusão perfeita entre a ozonioterapia aplicado a estética e a dermatologia integrativa"
 description: "Alquimia celular: A fusão perfeita entre a ozonioterapia aplicado a estética e a dermatologia integrativa"
 pubDate: "2026-12-24"
-heroImage: "/images/alquimia-celular-a-fusao-perfeita-entre-a-ozonioterapia-aplicado-a-estetica-e-a-.jpg"
+heroImage: "https://images.pexels.com/photos/6080320/pexels-photo-6080320.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "estética facial"

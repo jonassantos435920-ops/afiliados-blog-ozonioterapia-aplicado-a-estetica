@@ -2,7 +2,7 @@
 title: "De olho no futuro: As próximas fronteiras tecnológicas da ozonioterapia aplicado a estética no Brasil"
 description: "De olho no futuro: As próximas fronteiras tecnológicas da ozonioterapia aplicado a estética no Brasil"
 pubDate: "2026-12-24"
-heroImage: "/images/de-olho-no-futuro-as-proximas-fronteiras-tecnologicas-da-ozonioterapia-aplicado-.jpg"
+heroImage: "https://images.pexels.com/photos/39219400/pexels-photo-39219400.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "olho"
   - "futuro"

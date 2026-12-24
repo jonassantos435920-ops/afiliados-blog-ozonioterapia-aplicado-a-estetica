@@ -2,7 +2,7 @@
 title: "Bastidores da clínica moderna: O que acontece durante uma sessão de ozonioterapia aplicado a estética"
 description: "Bastidores da clínica moderna: O que acontece durante uma sessão de ozonioterapia aplicado a estética"
 pubDate: "2026-12-24"
-heroImage: "/images/bastidores-da-clinica-moderna-o-que-acontece-durante-uma-sessao-de-ozonioterapia.jpg"
+heroImage: "https://images.pexels.com/photos/29908196/pexels-photo-29908196.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia estética"
   - "tratamento de beleza"

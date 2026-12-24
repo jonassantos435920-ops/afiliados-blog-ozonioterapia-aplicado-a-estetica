@@ -2,7 +2,7 @@
 title: "Radiografia financeira: O investimento real em ozonioterapia aplicado a estética vale a pena a longo prazo?"
 description: "Radiografia financeira: O investimento real em ozonioterapia aplicado a estética vale a pena a longo prazo?"
 pubDate: "2026-12-24"
-heroImage: "/images/radiografia-financeira-o-investimento-real-em-ozonioterapia-aplicado-a-estetica-.jpg"
+heroImage: "https://images.pexels.com/photos/41449957/pexels-photo-41449957.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "estética"

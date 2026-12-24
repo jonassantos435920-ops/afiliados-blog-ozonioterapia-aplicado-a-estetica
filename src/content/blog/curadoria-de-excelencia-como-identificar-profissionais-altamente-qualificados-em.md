@@ -2,7 +2,7 @@
 title: "Curadoria de excelência: Como identificar profissionais altamente qualificados em ozonioterapia aplicado a estética"
 description: "Curadoria de excelência: Como identificar profissionais altamente qualificados em ozonioterapia aplicado a estética"
 pubDate: "2026-12-24"
-heroImage: "/images/curadoria-de-excelencia-como-identificar-profissionais-altamente-qualificados-em.jpg"
+heroImage: "https://images.pexels.com/photos/7108261/pexels-photo-7108261.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia estética"
   - "curadoria em saúde"

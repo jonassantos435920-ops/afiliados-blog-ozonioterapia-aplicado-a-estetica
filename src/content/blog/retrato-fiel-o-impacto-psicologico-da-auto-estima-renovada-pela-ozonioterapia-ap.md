@@ -2,7 +2,7 @@
 title: "Retrato fiel: O impacto psicológico da auto-estima renovada pela ozonioterapia aplicado a estética"
 description: "Retrato fiel: O impacto psicológico da auto-estima renovada pela ozonioterapia aplicado a estética"
 pubDate: "2026-12-24"
-heroImage: "/images/retrato-fiel-o-impacto-psicologico-da-auto-estima-renovada-pela-ozonioterapia-ap.jpg"
+heroImage: "https://images.pexels.com/photos/30815320/pexels-photo-30815320.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia estética"
   - "tratamento facial"

@@ -2,7 +2,7 @@
 title: "Radiância imediata: O protocolo express de ozonioterapia aplicado a estética para grandes eventos"
 description: "Radiância imediata: O protocolo express de ozonioterapia aplicado a estética para grandes eventos"
 pubDate: "2026-12-24"
-heroImage: "/images/radiancia-imediata-o-protocolo-express-de-ozonioterapia-aplicado-a-estetica-para.jpg"
+heroImage: "https://images.pexels.com/photos/11816689/pexels-photo-11816689.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "estética"

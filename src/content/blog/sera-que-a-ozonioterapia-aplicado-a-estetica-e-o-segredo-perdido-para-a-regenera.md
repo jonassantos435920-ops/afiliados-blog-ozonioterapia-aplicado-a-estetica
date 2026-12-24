@@ -2,7 +2,7 @@
 title: "Será que a ozonioterapia aplicado a estética é o segredo perdido para a regeneração celular cutânea?"
 description: "Será que a ozonioterapia aplicado a estética é o segredo perdido para a regeneração celular cutânea?"
 pubDate: "2026-12-24"
-heroImage: "/images/sera-que-a-ozonioterapia-aplicado-a-estetica-e-o-segredo-perdido-para-a-regenera.jpg"
+heroImage: "https://images.pexels.com/photos/16122144/pexels-photo-16122144.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "regeneração celular"

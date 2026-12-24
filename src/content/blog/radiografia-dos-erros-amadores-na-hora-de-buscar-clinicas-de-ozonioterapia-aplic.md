@@ -2,7 +2,7 @@
 title: "Radiografia dos erros amadores na hora de buscar clínicas de ozonioterapia aplicado a estética"
 description: "Radiografia dos erros amadores na hora de buscar clínicas de ozonioterapia aplicado a estética"
 pubDate: "2026-12-24"
-heroImage: "/images/radiografia-dos-erros-amadores-na-hora-de-buscar-clinicas-de-ozonioterapia-aplic.jpg"
+heroImage: "https://images.pexels.com/photos/37088838/pexels-photo-37088838.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "radiografia"
   - "erros"

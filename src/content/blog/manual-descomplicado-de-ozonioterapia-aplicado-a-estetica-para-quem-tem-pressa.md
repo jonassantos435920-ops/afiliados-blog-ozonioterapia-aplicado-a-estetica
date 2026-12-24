@@ -2,7 +2,7 @@
 title: "Manual Descomplicado de Ozonioterapia aplicado a estética para Quem Tem Pressa"
 description: "Manual Descomplicado de Ozonioterapia aplicado a estética para Quem Tem Pressa"
 pubDate: "2026-12-24"
-heroImage: "/images/manual-descomplicado-de-ozonioterapia-aplicado-a-estetica-para-quem-tem-pressa.jpg"
+heroImage: "https://images.pexels.com/photos/7233963/pexels-photo-7233963.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "estética facial"

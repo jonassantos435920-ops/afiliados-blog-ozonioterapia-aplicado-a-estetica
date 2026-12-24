@@ -2,7 +2,7 @@
 title: "Comparativo Real: Qual ozonioterapia aplicado a estética Entrega Mais pelo Preço?"
 description: "Comparativo Real: Qual ozonioterapia aplicado a estética Entrega Mais pelo Preço?"
 pubDate: "2026-12-24"
-heroImage: "/images/comparativo-real-qual-ozonioterapia-aplicado-a-estetica-entrega-mais-pelo-preco.jpg"
+heroImage: "https://images.pexels.com/photos/5972329/pexels-photo-5972329.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia estética"
   - "tratamento anti-aging"

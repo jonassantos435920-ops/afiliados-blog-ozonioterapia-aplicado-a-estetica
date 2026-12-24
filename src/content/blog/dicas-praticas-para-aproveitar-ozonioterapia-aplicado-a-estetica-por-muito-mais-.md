@@ -2,7 +2,7 @@
 title: "Dicas Práticas para Aproveitar Ozonioterapia aplicado a estética por Muito Mais Tempo"
 description: "Dicas Práticas para Aproveitar Ozonioterapia aplicado a estética por Muito Mais Tempo"
 pubDate: "2026-12-24"
-heroImage: "/images/dicas-praticas-para-aproveitar-ozonioterapia-aplicado-a-estetica-por-muito-mais-.jpg"
+heroImage: "https://images.pexels.com/photos/4586717/pexels-photo-4586717.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia estética"
   - "tratamentos estéticos anti-idade"

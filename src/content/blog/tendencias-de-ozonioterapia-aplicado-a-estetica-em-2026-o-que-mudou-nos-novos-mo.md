@@ -2,7 +2,7 @@
 title: "Tendências de Ozonioterapia aplicado a estética em 2026: O Que Mudou nos Novos Modelos"
 description: "Tendências de Ozonioterapia aplicado a estética em 2026: O Que Mudou nos Novos Modelos"
 pubDate: "2026-12-24"
-heroImage: "/images/tendencias-de-ozonioterapia-aplicado-a-estetica-em-2026-o-que-mudou-nos-novos-mo.jpg"
+heroImage: "https://images.pexels.com/photos/35983895/pexels-photo-35983895.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "estética 2026"

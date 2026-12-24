@@ -2,7 +2,7 @@
 title: "Perguntas Frequentes Sobre Ozonioterapia aplicado a estética Respondidas por Especialistas"
 description: "Perguntas Frequentes Sobre Ozonioterapia aplicado a estética Respondidas por Especialistas"
 pubDate: "2026-12-24"
-heroImage: "/images/perguntas-frequentes-sobre-ozonioterapia-aplicado-a-estetica-respondidas-por-esp.jpg"
+heroImage: "https://images.pexels.com/photos/10187145/pexels-photo-10187145.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Ozonioterapia"
   - "Estética Facial"

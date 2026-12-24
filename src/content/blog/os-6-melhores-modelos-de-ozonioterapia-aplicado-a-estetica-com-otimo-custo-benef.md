@@ -2,7 +2,7 @@
 title: "Os 6 Melhores Modelos de Ozonioterapia aplicado a estética com Ótimo Custo-Benefício"
 description: "Os 6 Melhores Modelos de Ozonioterapia aplicado a estética com Ótimo Custo-Benefício"
 pubDate: "2026-12-24"
-heroImage: "/images/os-6-melhores-modelos-de-ozonioterapia-aplicado-a-estetica-com-otimo-custo-benef.jpg"
+heroImage: "https://images.pexels.com/photos/7588571/pexels-photo-7588571.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia estética"
   - "aparelhos para ozônio"

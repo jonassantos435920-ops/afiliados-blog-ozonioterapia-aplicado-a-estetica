@@ -2,7 +2,7 @@
 title: "O Que Fazer Depois de Comprar Ozonioterapia aplicado a estética: Primeiros Ajustes"
 description: "O Que Fazer Depois de Comprar Ozonioterapia aplicado a estética: Primeiros Ajustes"
 pubDate: "2026-12-24"
-heroImage: "/images/o-que-fazer-depois-de-comprar-ozonioterapia-aplicado-a-estetica-primeiros-ajuste.jpg"
+heroImage: "https://images.pexels.com/photos/11816686/pexels-photo-11816686.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia estética"
   - "ajustes aparelho ozônio"

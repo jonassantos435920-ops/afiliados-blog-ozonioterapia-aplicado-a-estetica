@@ -2,7 +2,7 @@
 title: "Ranking Atualizado: Top 10 Destaques em Ozonioterapia aplicado a estética"
 description: "Ranking Atualizado: Top 10 Destaques em Ozonioterapia aplicado a estética"
 pubDate: "2026-12-24"
-heroImage: "/images/ranking-atualizado-top-10-destaques-em-ozonioterapia-aplicado-a-estetica.jpg"
+heroImage: "https://images.pexels.com/photos/16122134/pexels-photo-16122134.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "estética"

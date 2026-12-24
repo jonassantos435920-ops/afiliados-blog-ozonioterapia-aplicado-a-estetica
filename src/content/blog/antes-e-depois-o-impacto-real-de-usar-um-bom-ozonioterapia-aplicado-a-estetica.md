@@ -2,7 +2,7 @@
 title: "Antes e Depois: O Impacto Real de Usar um Bom ozonioterapia aplicado a estética"
 description: "Antes e Depois: O Impacto Real de Usar um Bom ozonioterapia aplicado a estética"
 pubDate: "2026-12-24"
-heroImage: "/images/antes-e-depois-o-impacto-real-de-usar-um-bom-ozonioterapia-aplicado-a-estetica.jpg"
+heroImage: "https://images.pexels.com/photos/36338411/pexels-photo-36338411.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia estética"
   - "benefícios ozonioterapia"

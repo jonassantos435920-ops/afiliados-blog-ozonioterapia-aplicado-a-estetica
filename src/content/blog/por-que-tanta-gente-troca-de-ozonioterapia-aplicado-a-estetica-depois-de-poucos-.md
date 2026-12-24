@@ -2,7 +2,7 @@
 title: "Por Que Tanta Gente Troca de Ozonioterapia aplicado a estética Depois de Poucos Meses?"
 description: "Por Que Tanta Gente Troca de Ozonioterapia aplicado a estética Depois de Poucos Meses?"
 pubDate: "2026-12-24"
-heroImage: "/images/por-que-tanta-gente-troca-de-ozonioterapia-aplicado-a-estetica-depois-de-poucos-.jpg"
+heroImage: "https://images.pexels.com/photos/38541484/pexels-photo-38541484.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia estética"
   - "aparelhos de ozônio"

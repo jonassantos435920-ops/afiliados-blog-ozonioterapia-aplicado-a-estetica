@@ -2,7 +2,7 @@
 title: "Manutenção de Ozonioterapia aplicado a estética: Cuidados Simples Que Evitam Prejuízo"
 description: "Manutenção de Ozonioterapia aplicado a estética: Cuidados Simples Que Evitam Prejuízo"
 pubDate: "2026-12-24"
-heroImage: "/images/manutencao-de-ozonioterapia-aplicado-a-estetica-cuidados-simples-que-evitam-prej.jpg"
+heroImage: "https://images.pexels.com/photos/6080320/pexels-photo-6080320.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "estética médica"

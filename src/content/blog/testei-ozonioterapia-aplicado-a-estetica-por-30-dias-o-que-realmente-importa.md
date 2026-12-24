@@ -2,7 +2,7 @@
 title: "Testei Ozonioterapia aplicado a estética por 30 Dias: O Que Realmente Importa"
 description: "Testei Ozonioterapia aplicado a estética por 30 Dias: O Que Realmente Importa"
 pubDate: "2026-12-24"
-heroImage: "/images/testei-ozonioterapia-aplicado-a-estetica-por-30-dias-o-que-realmente-importa.jpg"
+heroImage: "https://images.pexels.com/photos/16122142/pexels-photo-16122142.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "tratamentos estéticos"

@@ -2,7 +2,7 @@
 title: "Como Escolher ozonioterapia aplicado a estética Sem Jogar Dinheiro Fora (Passo a Passo)"
 description: "Como Escolher ozonioterapia aplicado a estética Sem Jogar Dinheiro Fora (Passo a Passo)"
 pubDate: "2026-12-24"
-heroImage: "/images/como-escolher-ozonioterapia-aplicado-a-estetica-sem-jogar-dinheiro-fora-passo-a-.jpg"
+heroImage: "https://images.pexels.com/photos/37773844/pexels-photo-37773844.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia estética"
   - "aparelhos de ozônio"

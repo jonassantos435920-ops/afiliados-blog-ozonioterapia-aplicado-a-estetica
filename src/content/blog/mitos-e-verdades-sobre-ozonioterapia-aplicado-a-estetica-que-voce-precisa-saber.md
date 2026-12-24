@@ -2,7 +2,7 @@
 title: "Mitos e Verdades Sobre Ozonioterapia aplicado a estética que Você Precisa Saber"
 description: "Mitos e Verdades Sobre Ozonioterapia aplicado a estética que Você Precisa Saber"
 pubDate: "2026-12-24"
-heroImage: "/images/mitos-e-verdades-sobre-ozonioterapia-aplicado-a-estetica-que-voce-precisa-saber.jpg"
+heroImage: "https://images.pexels.com/photos/34220542/pexels-photo-34220542.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonoterapia estética"
   - "benefícios da ozonioterapia"

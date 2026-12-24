@@ -2,7 +2,7 @@
 title: "3 Recursos Indispensáveis que Todo Bom ozonioterapia aplicado a estética Precisa Ter"
 description: "3 Recursos Indispensáveis que Todo Bom ozonioterapia aplicado a estética Precisa Ter"
 pubDate: "2026-12-24"
-heroImage: "/images/3-recursos-indispensaveis-que-todo-bom-ozonioterapia-aplicado-a-estetica-precisa.jpg"
+heroImage: "https://images.pexels.com/photos/3736280/pexels-photo-3736280.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "estética"

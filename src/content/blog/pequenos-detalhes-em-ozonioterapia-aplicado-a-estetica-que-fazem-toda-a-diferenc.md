@@ -2,7 +2,7 @@
 title: "Pequenos Detalhes em Ozonioterapia aplicado a estética Que Fazem Toda a Diferença no Uso"
 description: "Pequenos Detalhes em Ozonioterapia aplicado a estética Que Fazem Toda a Diferença no Uso"
 pubDate: "2026-12-24"
-heroImage: "/images/pequenos-detalhes-em-ozonioterapia-aplicado-a-estetica-que-fazem-toda-a-diferenc.jpg"
+heroImage: "https://images.pexels.com/photos/10187145/pexels-photo-10187145.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "estética"

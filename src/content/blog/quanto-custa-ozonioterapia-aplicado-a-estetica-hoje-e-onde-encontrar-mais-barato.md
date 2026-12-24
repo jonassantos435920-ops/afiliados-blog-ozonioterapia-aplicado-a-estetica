@@ -2,7 +2,7 @@
 title: "Quanto Custa Ozonioterapia aplicado a estética Hoje e Onde Encontrar Mais Barato?"
 description: "Quanto Custa Ozonioterapia aplicado a estética Hoje e Onde Encontrar Mais Barato?"
 pubDate: "2026-12-24"
-heroImage: "/images/quanto-custa-ozonioterapia-aplicado-a-estetica-hoje-e-onde-encontrar-mais-barato.jpg"
+heroImage: "https://images.pexels.com/photos/32434709/pexels-photo-32434709.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia estética"
   - "custo ozonioterapia"

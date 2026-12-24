@@ -2,7 +2,7 @@
 title: "Barato vs Premium em Ozonioterapia aplicado a estética: Onde Realmente Compensa Investir?"
 description: "Barato vs Premium em Ozonioterapia aplicado a estética: Onde Realmente Compensa Investir?"
 pubDate: "2026-12-24"
-heroImage: "/images/barato-vs-premium-em-ozonioterapia-aplicado-a-estetica-onde-realmente-compensa-i.jpg"
+heroImage: "https://images.pexels.com/photos/30741340/pexels-photo-30741340.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "estética"

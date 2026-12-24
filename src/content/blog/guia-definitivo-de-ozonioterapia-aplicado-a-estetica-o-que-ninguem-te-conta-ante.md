@@ -2,7 +2,7 @@
 title: "Guia Definitivo de Ozonioterapia aplicado a estética: O Que Ninguém Te Conta Antes da Compra"
 description: "Guia Definitivo de Ozonioterapia aplicado a estética: O Que Ninguém Te Conta Antes da Compra"
 pubDate: "2026-12-24"
-heroImage: "/images/guia-definitivo-de-ozonioterapia-aplicado-a-estetica-o-que-ninguem-te-conta-ante.jpg"
+heroImage: "https://images.pexels.com/photos/27271452/pexels-photo-27271452.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia estética"
   - "tratamentos de beleza"

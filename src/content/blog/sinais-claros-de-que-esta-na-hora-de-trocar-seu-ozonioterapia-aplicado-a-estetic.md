@@ -2,7 +2,7 @@
 title: "Sinais Claros de que Está na Hora de Trocar Seu Ozonioterapia aplicado a estética"
 description: "Sinais Claros de que Está na Hora de Trocar Seu Ozonioterapia aplicado a estética"
 pubDate: "2026-12-24"
-heroImage: "/images/sinais-claros-de-que-esta-na-hora-de-trocar-seu-ozonioterapia-aplicado-a-estetic.jpg"
+heroImage: "https://images.pexels.com/photos/6211939/pexels-photo-6211939.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "tratamentos faciais"

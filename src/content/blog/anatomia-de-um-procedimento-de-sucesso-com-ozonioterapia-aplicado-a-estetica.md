@@ -2,7 +2,7 @@
 title: "Anatomia de um procedimento de sucesso com ozonioterapia aplicado a estética"
 description: "Anatomia de um procedimento de sucesso com ozonioterapia aplicado a estética"
 pubDate: "2026-12-24"
-heroImage: "/images/anatomia-de-um-procedimento-de-sucesso-com-ozonioterapia-aplicado-a-estetica.jpg"
+heroImage: "https://images.pexels.com/photos/16100096/pexels-photo-16100096.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "anatomia"
   - "procedimento"

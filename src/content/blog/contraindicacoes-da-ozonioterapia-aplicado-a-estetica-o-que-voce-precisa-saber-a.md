@@ -2,7 +2,7 @@
 title: "Contraindicações da ozonioterapia aplicado a estética: o que você precisa saber antes da primeira sessão"
 description: "Contraindicações da ozonioterapia aplicado a estética: o que você precisa saber antes da primeira sessão"
 pubDate: "2026-12-24"
-heroImage: "/images/contraindicacoes-da-ozonioterapia-aplicado-a-estetica-o-que-voce-precisa-saber-a.jpg"
+heroImage: "https://images.pexels.com/photos/10600178/pexels-photo-10600178.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "tratamento estético"

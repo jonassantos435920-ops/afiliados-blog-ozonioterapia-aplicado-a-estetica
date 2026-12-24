@@ -2,7 +2,7 @@
 title: "Guia visual de ozonioterapia aplicado a estética: o passo a passo para resultados de alto padrão"
 description: "Guia visual de ozonioterapia aplicado a estética: o passo a passo para resultados de alto padrão"
 pubDate: "2026-12-24"
-heroImage: "/images/guia-visual-de-ozonioterapia-aplicado-a-estetica-o-passo-a-passo-para-resultados.jpg"
+heroImage: "https://images.pexels.com/photos/27271452/pexels-photo-27271452.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia estética"
   - "tratamentos faciais"

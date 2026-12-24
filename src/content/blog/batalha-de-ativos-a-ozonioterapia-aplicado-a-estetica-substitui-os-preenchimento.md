@@ -2,7 +2,7 @@
 title: "Batalha de ativos: a ozonioterapia aplicado a estética substitui os preenchimentos faciais?"
 description: "Batalha de ativos: a ozonioterapia aplicado a estética substitui os preenchimentos faciais?"
 pubDate: "2026-12-24"
-heroImage: "/images/batalha-de-ativos-a-ozonioterapia-aplicado-a-estetica-substitui-os-preenchimento.jpg"
+heroImage: "https://images.pexels.com/photos/7446678/pexels-photo-7446678.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "preenchimentos faciais"

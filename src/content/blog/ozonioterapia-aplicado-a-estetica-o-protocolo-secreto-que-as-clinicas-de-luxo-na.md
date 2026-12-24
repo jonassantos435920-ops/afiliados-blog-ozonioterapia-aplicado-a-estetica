@@ -2,7 +2,7 @@
 title: "Ozonioterapia aplicado a estética: o protocolo secreto que as clínicas de luxo não revelam"
 description: "Ozonioterapia aplicado a estética: o protocolo secreto que as clínicas de luxo não revelam"
 pubDate: "2026-12-24"
-heroImage: "/images/ozonioterapia-aplicado-a-estetica-o-protocolo-secreto-que-as-clinicas-de-luxo-na.jpg"
+heroImage: "https://images.pexels.com/photos/4586752/pexels-photo-4586752.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "tratamentos estéticos"

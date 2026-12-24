@@ -2,7 +2,7 @@
 title: "Como combinar a ozonioterapia aplicado a estética com microagulhamento para potencializar o colágeno"
 description: "Como combinar a ozonioterapia aplicado a estética com microagulhamento para potencializar o colágeno"
 pubDate: "2026-12-24"
-heroImage: "/images/como-combinar-a-ozonioterapia-aplicado-a-estetica-com-microagulhamento-para-pote.jpg"
+heroImage: "https://images.pexels.com/photos/34220532/pexels-photo-34220532.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "microagulhamento"

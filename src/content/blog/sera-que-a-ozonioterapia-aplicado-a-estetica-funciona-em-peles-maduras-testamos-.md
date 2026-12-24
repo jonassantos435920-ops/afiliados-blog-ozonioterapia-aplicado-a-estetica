@@ -2,7 +2,7 @@
 title: "Será que a ozonioterapia aplicado a estética funciona em peles maduras? Testamos na prática"
 description: "Será que a ozonioterapia aplicado a estética funciona em peles maduras? Testamos na prática"
 pubDate: "2026-12-24"
-heroImage: "/images/sera-que-a-ozonioterapia-aplicado-a-estetica-funciona-em-peles-maduras-testamos-.jpg"
+heroImage: "https://images.pexels.com/photos/7581083/pexels-photo-7581083.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonoterapia"
   - "cuidados com a pele"

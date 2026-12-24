@@ -2,7 +2,7 @@
 title: "O impacto invisível da ozonioterapia aplicado a estética na oxigenação celular profunda"
 description: "O impacto invisível da ozonioterapia aplicado a estética na oxigenação celular profunda"
 pubDate: "2026-12-24"
-heroImage: "/images/o-impacto-invisivel-da-ozonioterapia-aplicado-a-estetica-na-oxigenacao-celular-p.jpg"
+heroImage: "https://images.pexels.com/photos/10461533/pexels-photo-10461533.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonoterapia"
   - "estética avançada"

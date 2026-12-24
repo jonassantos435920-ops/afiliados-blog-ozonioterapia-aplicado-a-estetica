@@ -2,7 +2,7 @@
 title: "Transformações radicais: o antes e depois surpreendente da ozonioterapia aplicado a estética em cicatrizes"
 description: "Transformações radicais: o antes e depois surpreendente da ozonioterapia aplicado a estética em cicatrizes"
 pubDate: "2026-12-24"
-heroImage: "/images/transformacoes-radicais-o-antes-e-depois-surpreendente-da-ozonioterapia-aplicado.jpg"
+heroImage: "https://images.pexels.com/photos/4519227/pexels-photo-4519227.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "estética facial"

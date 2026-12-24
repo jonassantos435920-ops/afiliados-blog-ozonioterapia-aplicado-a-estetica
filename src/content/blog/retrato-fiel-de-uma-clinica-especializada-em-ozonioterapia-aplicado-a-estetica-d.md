@@ -2,7 +2,7 @@
 title: "Retrato fiel de uma clínica especializada em ozonioterapia aplicado a estética de alto rendimento"
 description: "Retrato fiel de uma clínica especializada em ozonioterapia aplicado a estética de alto rendimento"
 pubDate: "2026-12-24"
-heroImage: "/images/retrato-fiel-de-uma-clinica-especializada-em-ozonioterapia-aplicado-a-estetica-d.jpg"
+heroImage: "https://images.pexels.com/photos/7446690/pexels-photo-7446690.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Ozonioterapia"
   - "Clínicas especializadas em estética"

@@ -2,7 +2,7 @@
 title: "Sinais claros de que sua pele está clamando por ozonioterapia aplicado a estética urgente"
 description: "Sinais claros de que sua pele está clamando por ozonioterapia aplicado a estética urgente"
 pubDate: "2026-12-24"
-heroImage: "/images/sinais-claros-de-que-sua-pele-esta-clamando-por-ozonioterapia-aplicado-a-estetic.jpg"
+heroImage: "https://images.pexels.com/photos/7582561/pexels-photo-7582561.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "saúde da pele"

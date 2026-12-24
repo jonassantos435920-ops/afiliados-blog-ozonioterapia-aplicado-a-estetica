@@ -2,7 +2,7 @@
 title: "Mitos e verdades contados por especialistas sobre a ozonioterapia aplicado a estética"
 description: "Mitos e verdades contados por especialistas sobre a ozonioterapia aplicado a estética"
 pubDate: "2026-12-24"
-heroImage: "/images/mitos-e-verdades-contados-por-especialistas-sobre-a-ozonioterapia-aplicado-a-est.jpg"
+heroImage: "https://images.pexels.com/photos/33756692/pexels-photo-33756692.png?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Ozonioterapia"
   - "Estética Facial"

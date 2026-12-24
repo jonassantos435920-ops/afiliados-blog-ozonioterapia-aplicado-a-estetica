@@ -2,7 +2,7 @@
 title: "Investigação exclusiva sobre os efeitos a longo prazo da ozonioterapia aplicado a estética"
 description: "Investigação exclusiva sobre os efeitos a longo prazo da ozonioterapia aplicado a estética"
 pubDate: "2026-12-24"
-heroImage: "/images/investigacao-exclusiva-sobre-os-efeitos-a-longo-prazo-da-ozonioterapia-aplicado-.jpg"
+heroImage: "https://images.pexels.com/photos/8371716/pexels-photo-8371716.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "estética"

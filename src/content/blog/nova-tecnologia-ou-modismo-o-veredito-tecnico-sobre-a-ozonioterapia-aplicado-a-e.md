@@ -2,7 +2,7 @@
 title: "Nova tecnologia ou modismo? O veredito técnico sobre a ozonioterapia aplicado a estética"
 description: "Nova tecnologia ou modismo? O veredito técnico sobre a ozonioterapia aplicado a estética"
 pubDate: "2026-12-24"
-heroImage: "/images/nova-tecnologia-ou-modismo-o-veredito-tecnico-sobre-a-ozonioterapia-aplicado-a-e.jpg"
+heroImage: "https://images.pexels.com/photos/5668484/pexels-photo-5668484.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia estética"
   - "tratamentos de pele"

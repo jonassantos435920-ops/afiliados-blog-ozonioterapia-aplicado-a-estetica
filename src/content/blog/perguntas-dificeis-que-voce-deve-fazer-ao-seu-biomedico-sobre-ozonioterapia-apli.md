@@ -2,7 +2,7 @@
 title: "Perguntas difíceis que você deve fazer ao seu biomédico sobre ozonioterapia aplicado a estética"
 description: "Perguntas difíceis que você deve fazer ao seu biomédico sobre ozonioterapia aplicado a estética"
 pubDate: "2026-12-24"
-heroImage: "/images/perguntas-dificeis-que-voce-deve-fazer-ao-seu-biomedico-sobre-ozonioterapia-apli.jpg"
+heroImage: "https://images.pexels.com/photos/11589239/pexels-photo-11589239.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "Ozonioterapia Estética"
   - "Benefícios da Ozonioterapia"

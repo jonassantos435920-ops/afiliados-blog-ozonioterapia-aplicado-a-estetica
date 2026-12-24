@@ -2,7 +2,7 @@
 title: "Fatos surpreendentes que a indústria da beleza esconde sobre a ozonioterapia aplicado a estética"
 description: "Fatos surpreendentes que a indústria da beleza esconde sobre a ozonioterapia aplicado a estética"
 pubDate: "2026-12-24"
-heroImage: "/images/fatos-surpreendentes-que-a-industria-da-beleza-esconde-sobre-a-ozonioterapia-apl.jpg"
+heroImage: "https://images.pexels.com/photos/36930734/pexels-photo-36930734.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "fatos"
   - "surpreendentes"

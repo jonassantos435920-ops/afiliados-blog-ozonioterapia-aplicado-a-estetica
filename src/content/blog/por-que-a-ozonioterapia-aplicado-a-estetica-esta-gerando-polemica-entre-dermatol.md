@@ -2,7 +2,7 @@
 title: "Por que a ozonioterapia aplicado a estética está gerando polêmica entre dermatologistas tradicionais?"
 description: "Por que a ozonioterapia aplicado a estética está gerando polêmica entre dermatologistas tradicionais?"
 pubDate: "2026-12-24"
-heroImage: "/images/por-que-a-ozonioterapia-aplicado-a-estetica-esta-gerando-polemica-entre-dermatol.jpg"
+heroImage: "https://images.pexels.com/photos/33506261/pexels-photo-33506261.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "estética dermatológica"

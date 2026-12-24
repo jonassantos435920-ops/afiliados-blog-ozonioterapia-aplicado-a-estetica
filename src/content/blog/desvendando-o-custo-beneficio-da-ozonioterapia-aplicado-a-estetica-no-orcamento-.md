@@ -2,7 +2,7 @@
 title: "Desvendando o custo-benefício da ozonioterapia aplicado a estética no orçamento anual de beleza"
 description: "Desvendando o custo-benefício da ozonioterapia aplicado a estética no orçamento anual de beleza"
 pubDate: "2026-12-24"
-heroImage: "/images/desvendando-o-custo-beneficio-da-ozonioterapia-aplicado-a-estetica-no-orcamento-.jpg"
+heroImage: "https://images.pexels.com/photos/11816686/pexels-photo-11816686.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia estética"
   - "tratamentos de beleza"

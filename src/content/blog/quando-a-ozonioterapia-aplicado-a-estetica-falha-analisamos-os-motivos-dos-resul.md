@@ -2,7 +2,7 @@
 title: "Quando a ozonioterapia aplicado a estética falha? Analisamos os motivos dos resultados frustrantes"
 description: "Quando a ozonioterapia aplicado a estética falha? Analisamos os motivos dos resultados frustrantes"
 pubDate: "2026-12-24"
-heroImage: "/images/quando-a-ozonioterapia-aplicado-a-estetica-falha-analisamos-os-motivos-dos-resul.jpg"
+heroImage: "https://images.pexels.com/photos/33756693/pexels-photo-33756693.png?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia"
   - "estética"

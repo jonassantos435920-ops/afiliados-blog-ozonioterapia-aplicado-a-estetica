@@ -2,7 +2,7 @@
 title: "Jornada da pele oleosa: como a ozonioterapia aplicado a estética equilibra o microbioma cutâneo"
 description: "Jornada da pele oleosa: como a ozonioterapia aplicado a estética equilibra o microbioma cutâneo"
 pubDate: "2026-12-24"
-heroImage: "/images/jornada-da-pele-oleosa-como-a-ozonioterapia-aplicado-a-estetica-equilibra-o-micr.jpg"
+heroImage: "https://images.pexels.com/photos/9316658/pexels-photo-9316658.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
 tags:
   - "ozonioterapia estética"
   - "pele oleosa"
